@@ -17,8 +17,8 @@
 \bibinfo{author}{Arciaga, M.}, \bibinfo{author}{Pastor, M.},
   \bibinfo{author}{Batac, R.}, \bibinfo{author}{Bantang, J.},
   \bibinfo{author}{Monterola, C.}, \bibinfo{year}{2009}.
-\newblock \bibinfo{title}{Experimental observation and empirical model of
-  enhanced heap stability resulting from mixing of granular materials}.
+\newblock \bibinfo{title}{Experimental observation and an empirical model of
+  enhanced heap stability resulting from the mixing of granular materials}.
 \newblock \bibinfo{journal}{Journal of Statistical Mechanics: Theory and
   Experiment} \bibinfo{volume}{2009}, \bibinfo{pages}{P07040}.
 \newblock \DOIprefix\doi{10.1088/1742-5468/2009/07/P07040}.
@@ -40,7 +40,7 @@
   Tuszynski}]{Beauchemin2005}
 \bibinfo{author}{Beauchemin, C.}, \bibinfo{author}{Samuel, J.},
   \bibinfo{author}{Tuszynski, J.}, \bibinfo{year}{2005}.
-\newblock \bibinfo{title}{A simple cellular automaton model for influenza a
+\newblock \bibinfo{title}{A simple cellular automaton model for influenza {A}
   viral infections}.
 \newblock \bibinfo{journal}{Journal of Theoretical Biology}
   \bibinfo{volume}{232}, \bibinfo{pages}{223--234}.
@@ -75,16 +75,18 @@
   \bibinfo{year}{2006}.
 \newblock \bibinfo{title}{Effects of heterogeneity in residential preferences
   on an agent-based model of urban sprawl}.
-\newblock \bibinfo{journal}{Ecology and Society} \bibinfo{volume}{11}.
-\newblock \URLprefix \url{http://www.jstor.org/stable/26267798}.
+\newblock \bibinfo{journal}{Ecology and Society} \bibinfo{volume}{11},
+  \bibinfo{pages}{46}.
+\newblock \DOIprefix\doi{10.5751/ES-01749-110146}.
 %Type = Article
 \bibitem[{Castellano et~al.(2009)Castellano, Fortunato and
   Loreto}]{castellano2009statistical}
 \bibinfo{author}{Castellano, C.}, \bibinfo{author}{Fortunato, S.},
   \bibinfo{author}{Loreto, V.}, \bibinfo{year}{2009}.
 \newblock \bibinfo{title}{Statistical physics of social dynamics}.
-\newblock \bibinfo{journal}{Reviews of modern physics} \bibinfo{volume}{81},
+\newblock \bibinfo{journal}{Reviews of Modern Physics} \bibinfo{volume}{81},
   \bibinfo{pages}{591--646}.
+\newblock \DOIprefix\doi{10.1103/RevModPhys.81.591}.
 %Type = Article
 \bibitem[{Cirillo et~al.(2024)Cirillo, Lancia and Spitoni}]{cirillo2024block}
 \bibinfo{author}{Cirillo, E.N.M.}, \bibinfo{author}{Lancia, G.},
@@ -102,18 +104,19 @@
   feedback, and near-seated peer groups on classroom engagement: An agent-based
   modeling approach}.
 \newblock \bibinfo{journal}{PLOS ONE} \bibinfo{volume}{16},
-  \bibinfo{pages}{1--19}.
+  \bibinfo{pages}{e0244935}.
 \newblock \URLprefix \url{https://doi.org/10.1371/journal.pone.0244935},
   \DOIprefix\doi{10.1371/journal.pone.0244935}.
-%Type = Inbook
+%Type = Incollection
 \bibitem[{Fern{\'a}ndez et~al.(2018)Fern{\'a}ndez, Louis and
   Nardi}]{Fernandez2018}
 \bibinfo{author}{Fern{\'a}ndez, R.}, \bibinfo{author}{Louis, P.Y.},
   \bibinfo{author}{Nardi, F.R.}, \bibinfo{year}{2018}.
-\newblock \bibinfo{title}{Overview: PCA Models and Issues}.
-  \bibinfo{publisher}{Springer International Publishing},
-  \bibinfo{address}{Cham}.
-\newblock pp. \bibinfo{pages}{1--30}.
+\newblock \bibinfo{title}{Overview: {PCA} models and issues}, in:
+  \bibinfo{editor}{Louis, P.Y.}, \bibinfo{editor}{Nardi, F.R.} (Eds.),
+  \bibinfo{booktitle}{Probabilistic Cellular Automata: Theory, Applications and
+  Future Perspectives}. \bibinfo{publisher}{Springer International Publishing},
+  \bibinfo{address}{Cham}, pp. \bibinfo{pages}{1--30}.
 \newblock \URLprefix \url{https://doi.org/10.1007/978-3-319-65558-1_1},
   \DOIprefix\doi{10.1007/978-3-319-65558-1_1}.
 %Type = Misc
@@ -122,8 +125,8 @@
   \bibinfo{year}{1997}.
 \newblock \bibinfo{title}{Cellular automata models for diffusion of
   innovations}.
-\newblock \href{http://arxiv.org/abs/adap-org/9704002}{\tt
-  arXiv:adap-org/9704002}.
+\newblock \DOIprefix\doi{10.48550/arXiv.adap-org/9704002},
+  \href{http://arxiv.org/abs/adap-org/9704002}{\tt arXiv:adap-org/9704002}.
 %Type = Article
 \bibitem[{Hake(1998)}]{hake1998}
 \bibinfo{author}{Hake, R.R.}, \bibinfo{year}{1998}.
@@ -140,8 +143,9 @@
   \bibinfo{year}{2011}.
 \newblock \bibinfo{title}{Emergent behaviors from a cellular automaton model
   for invasive tumor growth in heterogeneous microenvironments}.
-\newblock \bibinfo{journal}{PLoS computational biology} \bibinfo{volume}{7},
+\newblock \bibinfo{journal}{PLoS Computational Biology} \bibinfo{volume}{7},
   \bibinfo{pages}{e1002314}.
+\newblock \DOIprefix\doi{10.1371/journal.pcbi.1002314}.
 %Type = Article
 \bibitem[{Kari(2005)}]{kari2005catheory}
 \bibinfo{author}{Kari, J.}, \bibinfo{year}{2005}.
@@ -165,7 +169,7 @@
 \bibitem[{Lasry et~al.(2008)Lasry, Mazur and Watkins}]{lasry2008peer}
 \bibinfo{author}{Lasry, N.}, \bibinfo{author}{Mazur, E.},
   \bibinfo{author}{Watkins, J.}, \bibinfo{year}{2008}.
-\newblock \bibinfo{title}{Peer instruction: From harvard to the two-year
+\newblock \bibinfo{title}{Peer instruction: From {Harvard} to the two-year
   college}.
 \newblock \bibinfo{journal}{American Journal of Physics} \bibinfo{volume}{76},
   \bibinfo{pages}{1066--1069}.
@@ -178,24 +182,25 @@
   \bibinfo{author}{Giovanini, L.}, \bibinfo{year}{2014}.
 \newblock \bibinfo{title}{Addressing population heterogeneity and distribution
   in epidemics models using a cellular automata approach}.
-\newblock \bibinfo{journal}{BMC research notes} \bibinfo{volume}{7},
+\newblock \bibinfo{journal}{BMC Research Notes} \bibinfo{volume}{7},
   \bibinfo{pages}{234}.
+\newblock \DOIprefix\doi{10.1186/1756-0500-7-234}.
 %Type = Book
 \bibitem[{Louis and Nardi(2018)}]{louis2018probabilistic}
-\bibinfo{author}{Louis, P.Y.}, \bibinfo{author}{Nardi, F.},
+\bibinfo{editor}{Louis, P.Y.}, \bibinfo{editor}{Nardi, F.R.} (Eds.),
   \bibinfo{year}{2018}.
-\newblock \bibinfo{title}{Probabilistic Cellular Automata : Theory,
-  Applications and Future Perspectives}.
+\newblock \bibinfo{title}{Probabilistic Cellular Automata: Theory, Applications
+  and Future Perspectives}. volume~\bibinfo{volume}{27} of
+  \textit{\bibinfo{series}{Emergence, Complexity and Computation}}.
+\newblock \bibinfo{publisher}{Springer International Publishing},
+  \bibinfo{address}{Cham}.
 \newblock \DOIprefix\doi{10.1007/978-3-319-65558-1}.
-%Type = Article
-\bibitem[{Mazur and Hilborn(1997)}]{mazur1997peer}
-\bibinfo{author}{Mazur, E.}, \bibinfo{author}{Hilborn, R.C.},
-  \bibinfo{year}{1997}.
-\newblock \bibinfo{title}{Peer instruction: A user's manual}.
-\newblock \bibinfo{journal}{Physics Today} \bibinfo{volume}{50},
-  \bibinfo{pages}{68--69}.
-\newblock \URLprefix \url{https://doi.org/10.1063/1.881735},
-  \DOIprefix\doi{10.1063/1.881735}.
+%Type = Book
+\bibitem[{Mazur(1997)}]{mazur1997peer}
+\bibinfo{author}{Mazur, E.}, \bibinfo{year}{1997}.
+\newblock \bibinfo{title}{Peer Instruction: A User's Manual}.
+\newblock \bibinfo{publisher}{Prentice Hall}, \bibinfo{address}{Upper Saddle
+  River, NJ}.
 %Type = Article
 \bibitem[{Monterola et~al.(2009)Monterola, Roxas and
   Carreon-Monterola}]{monterola2009}
@@ -208,13 +213,14 @@
 \newblock \URLprefix
   \url{https://onlinelibrary.wiley.com/doi/abs/10.1002/cplx.20237},
   \DOIprefix\doi{10.1002/cplx.20237}.
-%Type = Inbook
+%Type = Incollection
 \bibitem[{Nitta(2019)}]{nitta2019mathematical}
 \bibinfo{author}{Nitta, H.}, \bibinfo{year}{2019}.
-\newblock \bibinfo{title}{A Mathematical Model of Peer Instruction and Its
-  Applications}. \bibinfo{publisher}{Springer International Publishing},
-  \bibinfo{address}{Cham}.
-\newblock pp. \bibinfo{pages}{87--98}.
+\newblock \bibinfo{title}{A mathematical model of peer instruction and its
+  applications}, in: \bibinfo{editor}{Pietrocola, M.} (Ed.),
+  \bibinfo{booktitle}{Upgrading Physics Education to Meet the Needs of
+  Society}. \bibinfo{publisher}{Springer International Publishing},
+  \bibinfo{address}{Cham}, pp. \bibinfo{pages}{87--98}.
 \newblock \URLprefix \url{https://doi.org/10.1007/978-3-319-96163-7_5},
   \DOIprefix\doi{10.1007/978-3-319-96163-7_5}.
 %Type = Article
@@ -274,13 +280,14 @@
 \newblock \URLprefix
   \url{https://www.science.org/doi/abs/10.1126/science.1165919},
   \DOIprefix\doi{10.1126/science.1165919}.
-%Type = Inproceedings
+%Type = Article
 \bibitem[{Sy et~al.(2024)Sy, Ramos and Bantang}]{SelfSPP}
 \bibinfo{author}{Sy, C.I.T.}, \bibinfo{author}{Ramos, R.X.A.},
   \bibinfo{author}{Bantang, J.Y.}, \bibinfo{year}{2024}.
 \newblock \bibinfo{title}{Learning dynamics in a cellular automata model of
-  classroom peer-to-peer interactions}, in: \bibinfo{booktitle}{Proceedings of
-  the Samahang Pisika ng Pilipinas}, pp. \bibinfo{pages}{SPP--2024--1E--04}.
+  classroom peer-to-peer interactions}.
+\newblock \bibinfo{journal}{Proceedings of the Samahang Pisika ng Pilipinas}
+  \bibinfo{volume}{42}, \bibinfo{pages}{{SPP\char45 2024\char45 1E\char45 04}}.
 \newblock \URLprefix
   \url{https://proceedings.spp-online.org/article/view/SPP-2024-1E-04}.
 %Type = Article
